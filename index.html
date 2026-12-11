@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#09000f">
+
+  <title>Aniversário</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<main id="app">
+
+  <!-- CAPA -->
+  <section id="cover" class="screen active">
+
+    <img
+      src="assets/capa.png"
+      alt="Milena Rocha - Pink Verse"
+      class="cover-image"
+    >
+
+    <div class="cover-action">
+      <span class="comic-arrow">↘</span>
+
+      <button id="startButton" class="play-button">
+        <span class="play-icon">▶</span>
+        CLIQUE AQUI PARA LER
+      </button>
+    </div>
+
+  </section>
+
+
+  <!-- HISTÓRIA -->
+  <section id="story" class="screen">
+
+    <div id="pageFrame" class="page-frame">
+
+      <!-- PRÓXIMA CENA, POR BAIXO -->
+      <img
+        id="sceneImage"
+        src="assets/cena1.png"
+        alt="Página da história"
+      >
+
+      <!-- PÁGINA ATUAL, QUE SERÁ VIRADA -->
+      <div id="pageTurnSheet" class="page-turn-sheet">
+
+        <img
+          id="turningPageImage"
+          class="turning-page-image"
+          src="assets/cena1.png"
+          alt=""
+        >
+
+        <!-- IMAGEM REAL DA DOBRA -->
+        <img
+          id="pageCurl"
+          class="page-curl"
+          src="assets/dobra.png"
+          alt=""
+        >
+
+      </div>
+
+    </div>
+
+    <!-- PROGRESSO DA HISTÓRIA -->
+    <div class="page-progress">
+      <span id="progressBar"></span>
+    </div>
+
+  </section>
+
+
+  <!-- SEQUÊNCIA FINAL -->
+  <section id="finalSequence" class="screen">
+
+    <!-- PERSONAGENS -->
+    <div class="character-stage">
+
+      <img
+        src="assets/milena1.png"
+        id="milena1"
+        class="character character-first"
+        alt="Milena trabalhando no computador"
+      >
+
+      <img
+        src="assets/milena2.png"
+        id="milena2"
+        class="character"
+        alt="Milena olhando para você"
+      >
+
+      <img
+        src="assets/milena3.png"
+        id="milena3"
+        class="character"
+        alt="Milena olhando para cima"
+      >
+
+      <!-- BALÃO -->
+      <img
+        src="assets/balao1.png"
+        id="secretBalloon"
+        class="secret-balloon"
+        alt="Opss, você descobriu o meu segredo"
+      >
+
+    </div>
+
+
+    <!-- CARD E BOTÃO QUE CAEM -->
+    <div id="fallingInvite" class="falling-invite">
+
+      <div class="transition-card">
+
+        <div class="card-corner">✦</div>
+
+        <span class="caption-label">
+          A HISTÓRIA CONTINUA...
+        </span>
+
+        <div class="card-spider">
+          <span class="spider-line"></span>
+        </div>
+
+        <h1>
+          TODA HEROÍNA PRECISA DE
+          <span>UMA EQUIPE ESPECIAL!</span>
+        </h1>
+
+        <p class="card-message">
+          DITO ISSO...
+          <strong>PRECISO DE VOCÊ!</strong>
+        </p>
+
+      </div>
+
+      <button id="continueButton" class="comic-button">
+        <span class="button-text">
+          CLIQUE AQUI PARA CONTINUAR
+        </span>
+        <span class="button-arrow">➜</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONVITE — PAINEL DE MISSÃO -->
+  <section id="invitation" class="screen">
+    <div class="mission-shell">
+
+      <header class="mission-topbar">
+        <span class="mission-brand">ARQUIVO CONFIDENCIAL #022</span>
+        <span class="mission-access"><i></i> ACESSO AUTORIZADO</span>
+      </header>
+
+      <div class="mission-heading">
+        <span class="mission-counter" id="missionCounter">01 / 04</span>
+      </div>
+
+      <div class="mission-viewport" id="missionViewport">
+
+        <article class="mission-slide active" data-slide="0">
+          <div class="mission-emblem">✳</div>
+          <h1>MISSÃO<br><span>ESPECIAL</span></h1>
+          <div class="mission-rule"></div>
+          <div class="mission-brief">
+            <span class="mission-label">OBJETIVO DA OPERAÇÃO</span>
+            <h2>AGENTE, VOCÊ FOI SELECIONADO.</h2>
+            <p>Uma celebração está prestes a acontecer. Sua presença é necessária para concluir esta missão.</p>
+            <span class="mission-status">STATUS: AGUARDANDO AGENTE</span>
+          </div>
+        </article>
+
+        <article class="mission-slide" data-slide="1">
+          <h2 class="slide-title">INFORMAÇÕES<br><span>DA MISSÃO</span></h2>
+          <div class="mission-data-card">
+            <div class="mission-data-row">
+              <span class="mission-data-icon">▦</span>
+              <div><small>DATA</small><strong>22 DE DEZEMBRO</strong><span>TERÇA-FEIRA · 2026</span></div>
+            </div>
+            <div class="mission-data-row">
+              <span class="mission-data-icon">◷</span>
+              <div><small>HORÁRIO</small><strong>19H30</strong></div>
+            </div>
+            <div class="mission-data-row">
+              <span class="mission-data-icon">⌖</span>
+              <div><small>PONTO DE ENCONTRO</small><strong>BRUM E MELLO CHURRASCARIA</strong><span>Dentro do Vera Gol</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="mission-slide" data-slide="2">
+          <h2 class="slide-title">DESTINO<br><span>IDENTIFICADO</span></h2>
+          <div class="mission-address">
+            Av. Vinte e Dois de Maio, 3428 · Outeiro das Pedras<br>
+            Itaboraí - RJ · CEP 24812-222
+          </div>
+          <div class="mission-map-frame">
+            <iframe
+              src="https://maps.google.com/maps?q=Brum%20e%20Mello%20Churrascaria%2C%20Av.%20Vinte%20e%20Dois%20de%20Maio%2C%203428%2C%20Itabora%C3%AD%20RJ&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              title="Mapa da Brum e Mello Churrascaria">
+            </iframe>
+          </div>
+          <a class="mission-map-link" href="https://www.google.com/maps/search/?api=1&query=Brum+e+Mello+Churrascaria+Av+Vinte+e+Dois+de+Maio+3428+Itaborai+RJ" target="_blank" rel="noopener">
+            ↗ ABRIR NO GOOGLE MAPS
+          </a>
+        </article>
+
+        <article class="mission-slide" data-slide="3">
+          <div class="mission-emblem">🕷</div>
+          <h2 class="slide-title">CONFIRMAÇÃO<br><span>DE PRESENÇA</span></h2>
+          <div class="mission-brief mission-confirm">
+            <span class="mission-label">AGUARDANDO RESPOSTA DO AGENTE</span>
+            <p>Para confirmar sua participação, envie uma mensagem pelo canal seguro.</p>
+          </div>
+          <a
+            class="mission-confirm-button"
+            href="https://wa.me/5521997389323?text=Oi%21%20Recebi%20minha%20convoca%C3%A7%C3%A3o%20para%20a%20miss%C3%A3o%20Pink%20Verse%20e%20confirmo%20minha%20presen%C3%A7a%21"
+            target="_blank"
+            rel="noopener">
+            CONFIRMAR PRESENÇA <span>↗</span>
+          </a>
+          <p class="mission-confidential">ESTA TRANSMISSÃO É CONFIDENCIAL.
+        </article>
+
+      </div>
+
+      <nav class="mission-navigation" aria-label="Navegação das etapas da missão">
+        <button type="button" id="missionPrev" class="mission-arrow" aria-label="Etapa anterior" disabled>‹</button>
+        <div class="mission-progress" id="missionProgress" aria-label="Progresso da missão">
+          <span class="current"></span><span></span><span></span><span></span>
+        </div>
+        <button type="button" id="missionNext" class="mission-arrow" aria-label="Próxima etapa">›</button>
+      </nav>
+
+      <div class="mission-bottomline">
+        <span>DESLIZE OU USE AS SETAS</span>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- PERSONAGEM IMPACIENTE — FIXA NO CANTO INFERIOR -->
+<img id="impatientMilena" src="assets/milenaim.png" alt="" aria-hidden="true">
+
+<!-- MÚSICA -->
+<audio
+  id="backgroundMusic"
+  src="assets/miles.mp3"
+  preload="auto">
+</audio>
+
+
+<!-- JAVASCRIPT -->
+<script src="convite.js"></script>
+
+</body>
+</html>
