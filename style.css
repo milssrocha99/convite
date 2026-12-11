@@ -2312,3 +2312,34 @@ and (min-height: 840px) {
         transform: translateY(0);
     }
   }
+
+/* PINK VERSE — ÍCONES SVG PERSONALIZADOS */
+.comic-arrow, .play-icon, .button-arrow, .mission-emblem,
+.mission-data-icon, .mission-map-link, .mission-confirm-button,
+.mission-arrow, .card-corner { display: inline-flex; align-items: center; justify-content: center; }
+
+.comic-arrow svg, .play-icon svg, .card-corner svg, .button-arrow svg,
+.mission-emblem svg, .mission-data-icon svg, .mission-map-link svg,
+.mission-confirm-button svg, .mission-arrow svg {
+  display: block; width: 1em; height: 1em; fill: none;
+  stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.comic-arrow { width: 38px; height: 38px; }
+.comic-arrow svg { width: 100%; height: 100%; }
+.play-icon { width: 18px; height: 18px; vertical-align: -4px; margin-right: 7px; }
+.play-icon svg { width: 100%; height: 100%; fill: currentColor; }
+.card-corner { width: 22px; height: 22px; }
+.card-corner svg { width: 100%; height: 100%; }
+.button-arrow { width: 22px; height: 22px; }
+.button-arrow svg { width: 100%; height: 100%; }
+.mission-emblem { min-height: 44px; }
+.mission-emblem svg { width: 44px; height: 44px; stroke: var(--pink-light); filter: drop-shadow(0 0 5px var(--pink)) drop-shadow(0 0 12px #ff168f); }
+.mission-spider svg { width: 46px; height: 46px; stroke: var(--pink-light); }
+.mission-spider svg .svg-accent { stroke: #fff4f9; stroke-width: 2.8; }
+.mission-data-icon { display: grid; place-items: center; }
+.mission-data-icon svg { width: 25px; height: 25px; stroke: var(--pink-light); }
+.mission-map-link svg, .mission-confirm-button svg { width: 17px; height: 17px; flex: 0 0 17px; }
+.confirm-external { display: inline-flex; align-items: center; }
+.mission-arrow { display: grid; place-items: center; }
+.mission-arrow svg { width: 21px; height: 21px; stroke: var(--pink-light); }
+.mission-arrow:disabled svg { stroke: #b77aa8; }
