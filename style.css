@@ -2343,3 +2343,15 @@ and (min-height: 840px) {
 .mission-arrow { display: grid; place-items: center; }
 .mission-arrow svg { width: 21px; height: 21px; stroke: var(--pink-light); }
 .mission-arrow:disabled svg { stroke: #b77aa8; }
+
+.mission-complete svg {
+    width: 42px;
+    height: 42px;
+    fill: none;
+    stroke: var(--pink-light);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 7px var(--pink))
+            drop-shadow(0 0 12px #ff168f);
+}
