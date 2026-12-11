@@ -2360,6 +2360,17 @@ and (min-height: 840px) {
     display: flex;
     justify-content: center;
     align-items: center;
+    animation: emblemFloat 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mission-access i,
+    .mission-slide h1,
+    .mission-slide .slide-title,
+    .mission-emblem,
+    .alert-emblem {
+        animation: none !important;
+    }
 }
 
 .alert-emblem svg {
